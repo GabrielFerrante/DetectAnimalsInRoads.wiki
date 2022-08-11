@@ -15,7 +15,8 @@ Directory structure in YoloV4Scaled-Model folder:
 *      labels
 *          train (annotations txt)
 *          val (annotations txt)
-*      yolov5 (detector folder)
+*      mish-cuda
+*      ScaledYOLOv4 (detector folder)
 *      BRA-Dataset.yaml
 
 
