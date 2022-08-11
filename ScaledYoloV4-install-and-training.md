@@ -8,7 +8,7 @@ Install mish-cuda
 
 Directory structure in YoloV4Scaled-Model folder:
 
-*  YoloV5-Model
+*  YoloV4Scaled-Model
 *      images (BRA-Dataset)
 *          train (images)
 *          val (images)
