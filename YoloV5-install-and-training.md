@@ -6,16 +6,16 @@ Follow the installation tutorial !
 
 Directory structure in YoloV5-Model folder:
 
-* YoloV5-Model
-*     images (BRA-Dataset)
-*         train (images)
-*         val (images)
-*     labels
-*         train (annotations txt)
-*         val (annotations txt)
+> * YoloV5-Model
+> *     images (BRA-Dataset)
+> *         train (images)
+> *         val (images)
+> *     labels
+> *         train (annotations txt)
+> *         val (annotations txt)
 
-*     yolov5 (detector folder)
-*     BRA-Dataset.yaml
+> *     yolov5 (detector folder)
+> *     BRA-Dataset.yaml
 
 
 Download pretrained weights: Nano ,Small, Medium, Large, eXtra
