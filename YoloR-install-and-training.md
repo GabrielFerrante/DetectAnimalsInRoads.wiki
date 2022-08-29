@@ -1,0 +1,8 @@
+GitClone repository 
+
+https://github.com/WongKinYiu/yolor
+
+
+Command for train:
+
+python3 train.py --batch-size 32 --img 416 416 --data BRA-Dataset.yaml --cfg cfg/yolor_csp.cfg --weights yolor_csp.pt --device 0 --name yolor_cspBRA --hyp hyp.scratch.1280.yaml --epochs 351
