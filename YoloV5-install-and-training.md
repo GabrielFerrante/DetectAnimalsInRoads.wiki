@@ -5,14 +5,8 @@ https://github.com/ultralytics/yolov5
 Follow the installation tutorial !
 
 Directory structure in YoloV5-Model folder:
-
-*  YoloV5-Model
-*      images (BRA-Dataset)
-*          train (images)
-*          val (images)
-*      labels
-*          train (annotations txt)
-*          val (annotations txt)
+*    BRA-Dataset  
+*    YoloV5-Model
 *      yolov5 (detector folder)
 *      BRA-Dataset.yaml
 
