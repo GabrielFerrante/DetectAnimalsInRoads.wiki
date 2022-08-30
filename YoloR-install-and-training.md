@@ -3,7 +3,7 @@ GitClone repository
 https://github.com/WongKinYiu/yolor
 
 
-Follow the tutorial for instalation
+Follow the installation tutorial !
 
 
 Command for train:
