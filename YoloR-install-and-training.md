@@ -5,6 +5,14 @@ https://github.com/WongKinYiu/yolor
 
 Follow the installation tutorial !
 
+Directory structure in YoloV5-Model folder:
+*     BRA-Dataset  
+*     YoloR-Model
+*       yolor (detector folder)
+*       BRA-Dataset.yaml (copy for yolor)
+
+
+Download pretrained weights: CSP, p6, X or other.
 
 Command for train:
 
