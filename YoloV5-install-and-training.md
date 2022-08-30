@@ -5,10 +5,10 @@ https://github.com/ultralytics/yolov5
 Follow the installation tutorial !
 
 Directory structure in YoloV5-Model folder:
-*    BRA-Dataset  
-*    YoloV5-Model
-*      yolov5 (detector folder)
-*      BRA-Dataset.yaml
+*     BRA-Dataset  
+*     YoloV5-Model
+*       yolov5 (detector folder)
+*       BRA-Dataset.yaml
 
 
 Download pretrained weights: Nano ,Small, Medium, Large, eXtra
