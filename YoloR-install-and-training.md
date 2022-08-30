@@ -12,7 +12,7 @@ Directory structure in YoloV5-Model folder:
 *       BRA-Dataset.yaml (copy for yolor)
 
 
-Download pretrained weights: CSP, p6, X or other.
+Download pretrained weights: CSP, p6, CSP-X or other.
 
 Command for train:
 
