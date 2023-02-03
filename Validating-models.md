@@ -7,4 +7,4 @@
 <code>python test.py --img 416 --conf 0.001 --batch 8 --device 0 --data BRA-Dataset.yaml --weights ../../PESOS2/best_yolov4-p5BRACAug.pt --verbose --iou-thres 0.5 </code>
 
 ## YoloV5
-
+<code> python val.py --batch-size 16 --weights ../../PESOS2/best_v5N-CAug.pt --data ../BRA-Dataset.yaml --img 416 --conf-thres 0.5 --iou-thres 0.5 --device 0 --verbose --name ValidationV5-N-Caug </code>
