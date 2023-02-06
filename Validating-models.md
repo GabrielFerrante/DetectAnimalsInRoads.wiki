@@ -8,3 +8,7 @@
 
 ## YoloV5
 <code> python val.py --batch-size 16 --weights ../../PESOS2/best_v5N-CAug.pt --data ../BRA-Dataset.yaml --img 416 --conf-thres 0.5 --iou-thres 0.5 --device 0 --verbose --name ValidationV5-N-Caug </code>
+
+## YoloR
+
+<code> python test.py --data BRA-Dataset.yaml --img 416 --batch 32 --conf 0.5 --iou 0.5 --device 0 --cfg ../yolor_p6.cfg --weights ../../PESOS2/best_yoloRp6-CAug.pt --name yolor_p6CAug_val --verbose </code>
