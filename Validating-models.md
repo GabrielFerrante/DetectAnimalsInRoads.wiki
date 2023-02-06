@@ -11,4 +11,4 @@
 
 ## YoloR
 
-<code> python test.py --data BRA-Dataset.yaml --img 416 --batch 32 --conf 0.5 --iou 0.5 --device 0 --cfg ../yolor_p6.cfg --weights ../../PESOS2/best_yoloRp6-CAug.pt --name yolor_p6CAug_val --verbose </code>
+<code> python test.py --data BRA-Dataset.yaml --img 416 --batch 32 --conf 0.5 --iou 0.5 --device 0 --cfg ../yolor_p6.cfg --weights ../../PESOS2/best_yoloRp6-CAug.pt --name yolor_p6CAug_val --verbose --names data/BRA.names  </code>
