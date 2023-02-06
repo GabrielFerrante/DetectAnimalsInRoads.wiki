@@ -15,4 +15,4 @@
 
 ## YoloX
 
-<code>   </code>
+<code> python3 tools/eval.py -n yolox-m -c ../../PESOS2/best_YoloXM-CAug.pth -b 64 -d 1 --conf 0.5 -f ../BRA-DatasetAugExp-W-MTest.py   </code>
