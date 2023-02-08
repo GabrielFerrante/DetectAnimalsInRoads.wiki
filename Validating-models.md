@@ -16,3 +16,7 @@
 ## YoloX
 
 <code> python3 tools/eval.py -n yolox-m -c ../../PESOS2/best_YoloXM-CAug.pth -b 64 -d 1 --conf 0.5 -f ../BRA-DatasetAugExp-W-MTest.py   </code>
+
+## YoloV7
+
+<code> python test.py --data ../BRA-Dataset.yaml --img 416 --batch 32 --conf 0.5 --iou 0.5 --device 0 --weights ../../PESOS2/best_v7-CAug.pt --name yolov7_CAugTest </code>
