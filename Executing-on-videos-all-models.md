@@ -14,3 +14,7 @@
 ## YOLOR
 
 <code>python detect.py --source images/horses.jpg --weights yolor_d6.pt --conf 0.25 --img-size 640 --device cpu --names data/BRA.names --cfg cfg/yolor_p6.cfg</code>
+
+## YOLOX
+
+<code>python tools/demo.py image -n yolox-s -c /path/to/your/yolox_s.pth --path assets/dog.jpg --conf 0.25 --nms 0.45 --tsize 640 --save_result --device [cpu/gpu]  </code>
