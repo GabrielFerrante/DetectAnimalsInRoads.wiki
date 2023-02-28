@@ -18,3 +18,7 @@
 ## YOLOX
 
 <code>python tools/demo.py image -n yolox-s -c /path/to/your/yolox_s.pth --path assets/dog.jpg --conf 0.25 --nms 0.45 --tsize 640 --save_result --device [cpu/gpu]  </code>
+
+## YOLOV7
+
+<code>python detect.py --weights yolov7.pt --conf 0.5 --img-size 416 --source yourvideo.mp4  </code> 
